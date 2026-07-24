@@ -56,17 +56,27 @@ python scripts/build_ohlc.py
 **Page 1 — Price & Trend**
 Daily/hourly OHLC trend lines, volume bars, and KPI cards for price change %, VWAP, and total volume.
 
+![Price & Trend](screenshots/page1_price_trend.png)
+
 **Page 2 — Order Flow (Maker vs Taker)**
 Stacked volume by maker/taker role over time, share breakdown, and taker aggression trend — a proxy for buy/sell pressure.
+
+![Order Flow](screenshots/page2_order_flow.png)
 
 **Page 3 — Volume Profile**
 Volume-by-price-level histogram with an auto-calculated **Point of Control (POC)** — the price level with the highest traded volume, a real market-microstructure concept used to identify key support/resistance zones.
 
+![Volume Profile](screenshots/page3_volume_profile.png)
+
 **Page 4 — Time-Based Patterns**
 Volatility and trade activity by hour-of-day and day-of-week, visualized as a heatmap-style matrix — useful given BTC trades 24/7 across Asian, London, and NY sessions.
 
+![Time-Based Patterns](screenshots/page4_time_patterns.png)
+
 **Page 5 — Large / Block Trades**
 Table and scatter view of the largest trades (top 1% by size), broken down by maker/taker role and frequency over time.
+
+![Large Trades](screenshots/page5_large_trades.png)
 
 ---
 
