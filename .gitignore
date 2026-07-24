@@ -1,0 +1,19 @@
+# Raw and processed data (too large for GitHub, regenerate via scripts/build_ohlc.py)
+data/*.csv
+output/*.csv
+
+# Keep the folder structure visible in the repo
+!data/.gitkeep
+!output/.gitkeep
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Power BI
+*.pbix.bak
+
+# OS files
+.DS_Store
+Thumbs.db
